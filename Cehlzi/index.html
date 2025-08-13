@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Postula al COAR - Sé parte del cambio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    :root {
+      --coar-blue: #002855;
+      --coar-gold: #fdb813;
+      --coar-red: #c8102e;
+      --coar-light: #f4faff;
+    }
+    body {
+    
+      font-family: 'Inter', sans-serif;
+      background: var(--coar-light);
+      color: var(--coar-blue);
+      scroll-behavior: smooth;
+    }
+    h1, h2 {
+      font-family: 'Orbitron', sans-serif;
+    }
+    .slider {
+      position: relative;
+      overflow: hidden;
+      height: 85vh;
+    }
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .slide.active {
+      opacity: 1;
+      z-index: 10;
+    }
+    .marca {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      font-size: 0.8rem;
+      background: rgba(0,0,0,0.6);
+      padding: 4px 10px;
+      border-top-left-radius: 10px;
+      color: #aaa;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      z-index: 1000;
+      font-size: 28px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="menu p-4 flex justify-between items-center bg-white shadow sticky top-0 z-50">
+    <span class="text-xl font-bold text-[var(--coar-red)]">COAR Perú</span>
+    <ul class="hidden md:flex space-x-6 text-[var(--coar-blue)] font-semibold">
+      <li><a href="#beneficios" class="hover:text-[var(--coar-gold)]">Beneficios</a></li>
+      <li><a href="#testimonios" class="hover:text-[var(--coar-red)]">Testimonios</a></li>
+      <li><a href="#como-postular" class="hover:text-[var(--coar-blue)]">Postulación</a></li>
+      <li><a href="#faq" class="hover:text-[var(--coar-gold)]">FAQ</a></li>
+      <li><a href="#contacto" class="hover:text-[var(--coar-red)]">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <header class="slider">
+    <div class="slide active" style="background-image: url('https://www.minedu.gob.pe/coar/galeria/galeria1.jpg');">
+      <div class="h-full w-full flex flex-col items-center justify-center text-white text-center backdrop-blur-sm bg-black/40 animate-fade-in">
+        <h1 class="text-5xl font-bold mb-4 animate-pulse">Descubre tu potencial en el COAR</h1>
+        <p class="text-lg">Educación con visión internacional y excelencia académica</p>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://www.minedu.gob.pe/coar/galeria/galeria2.jpg');">
+      <div class="h-full w-full flex flex-col items-center justify-center text-white text-center backdrop-blur-sm bg-black/40">
+        <h1 class="text-5xl font-bold mb-4">Forma parte de una comunidad de líderes</h1>
+        <p class="text-lg">Tu futuro comienza con una decisión</p>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://www.minedu.gob.pe/coar/galeria/galeria3.jpg');">
+      <div class="h-full w-full flex flex-col items-center justify-center text-white text-center backdrop-blur-sm bg-black/40">
+        <h1 class="text-5xl font-bold mb-4">COAR: Vive, aprende, transforma</h1>
+        <p class="text-lg">Un espacio para crecer y brillar</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="beneficios" class="bg-white text-gray-800 py-20" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">Beneficios de estudiar en el COAR</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="p-6 bg-gray-50 rounded shadow hover:scale-105 transition-transform" data-aos="zoom-in">
+        <i class="fas fa-graduation-cap text-4xl text-[var(--coar-blue)] mb-4"></i>
+        <h3 class="text-xl font-semibold mb-2">Educación de calidad</h3>
+        <p>Docentes especializados y currículo con estándares internacionales.</p>
+      </div>
+      <div class="p-6 bg-gray-50 rounded shadow hover:scale-105 transition-transform" data-aos="zoom-in" data-aos-delay="200">
+        <i class="fas fa-globe text-4xl text-[var(--coar-gold)] mb-4"></i>
+        <h3 class="text-xl font-semibold mb-2">Intercambio cultural</h3>
+        <p>Conexión con jóvenes de todo el país y experiencias de intercambio únicas.</p>
+      </div>
+      <div class="p-6 bg-gray-50 rounded shadow hover:scale-105 transition-transform" data-aos="zoom-in" data-aos-delay="400">
+        <i class="fas fa-school text-4xl text-[var(--coar-red)] mb-4"></i>
+        <h3 class="text-xl font-semibold mb-2">Ambiente de excelencia</h3>
+        <p>Infraestructura moderna y espacios diseñados para el aprendizaje colaborativo.</p>
+      </div>
+    </div>
+  </section>
+  <section class="bg-gray-100 py-16" data-aos="fade-up">
+  <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">El COAR y el Bachillerato Internacional</h2>
+  <div class="max-w-5xl mx-auto px-6 text-lg space-y-6 text-gray-800">
+    <p>En el COAR, los estudiantes acceden al prestigioso Programa del Diploma del Bachillerato Internacional (IB), un currículo riguroso de dos años que prepara a jóvenes de 16 a 19 años para la universidad y el mundo.</p>
+    <p>Este programa promueve el pensamiento crítico, la investigación independiente y la conciencia intercultural a través de asignaturas integradas, proyectos personales y experiencias comunitarias.</p>
+    <p>COAR Cajamarca, como otros COAR del país, implementa el IB con excelencia, buscando formar líderes comprometidos con un Perú y un mundo más justo.</p>
+  </div>
+</section>
+<section class="bg-white py-16" data-aos="fade-up">
+  <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">Grupos de asignaturas IB</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto text-center">
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Lengua y Literatura</h3>
+      <p>Reflexión sobre el lenguaje y su poder. Desarrolla pensamiento crítico y comunicación avanzada.</p>
+    </div>
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Individuos y Sociedades</h3>
+      <p>Estudia historia, geografía, economía, psicología y más, entendiendo al ser humano en sociedad.</p>
+    </div>
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Ciencias</h3>
+      <p>Desde biología hasta ciencias del deporte. Combina conocimiento científico con indagación real.</p>
+    </div>
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Matemáticas</h3>
+      <p>Desarrollo lógico y resolución de problemas complejos en contextos diversos.</p>
+    </div>
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Artes Visuales</h3>
+      <p>Creatividad, reflexión cultural y exploración de la identidad a través del arte.</p>
+    </div>
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h3 class="font-semibold text-xl mb-2">Lengua B (Inglés)</h3>
+      <p>Dominio avanzado de una segunda lengua para comunicarte globalmente.</p>
+    </div>
+  </div>
+</section>
+<section class="bg-gray-100 py-16 text-gray-800" data-aos="fade-up">
+  <h2 class="text-3xl font-bold text-center mb-8 text-[var(--coar-red)]">Perfil del estudiante IB</h2>
+  <p class="text-center max-w-3xl mx-auto mb-10">El COAR forma estudiantes íntegros, reflexivos y globales. A través del Programa del Diploma IB, se promueven estos 10 atributos:</p>
+  <div class="grid grid-cols-2 md:grid-cols-5 gap-6 max-w-5xl mx-auto text-center text-sm font-semibold">
+    <div class="bg-white p-4 rounded shadow">Indagadores</div>
+    <div class="bg-white p-4 rounded shadow">Informados</div>
+    <div class="bg-white p-4 rounded shadow">Pensadores</div>
+    <div class="bg-white p-4 rounded shadow">Comunicadores</div>
+    <div class="bg-white p-4 rounded shadow">Íntegros</div>
+    <div class="bg-white p-4 rounded shadow">De mentalidad abierta</div>
+    <div class="bg-white p-4 rounded shadow">Solidarios</div>
+    <div class="bg-white p-4 rounded shadow">Audaces</div>
+    <div class="bg-white p-4 rounded shadow">Equilibrados</div>
+    <div class="bg-white p-4 rounded shadow">Reflexivos</div>
+  </div>
+</section>
+<section class="bg-white py-20" data-aos="fade-up">
+  <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">Componentes esenciales del IB</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto text-center">
+    <div class="p-6 bg-gray-100 rounded shadow">
+      <h3 class="text-xl font-semibold mb-2">Teoría del Conocimiento (TDC)</h3>
+      <p>Analiza cómo construimos el conocimiento. Desarrolla pensamiento crítico y reflexivo.</p>
+    </div>
+    <div class="p-6 bg-gray-100 rounded shadow">
+      <h3 class="text-xl font-semibold mb-2">Creatividad, Actividad y Servicio (CAS)</h3>
+      <p>Acciones que transforman. Vincula el aprendizaje con experiencias reales, servicio y arte.</p>
+    </div>
+    <div class="p-6 bg-gray-100 rounded shadow">
+      <h3 class="text-xl font-semibold mb-2">Monografía</h3>
+      <p>Trabajo de investigación de 4000 palabras. Es tu primer gran proyecto académico personal.</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="testimonios" class="bg-gray-100 py-20" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">Lo que dicen los estudiantes</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="bg-white p-6 rounded shadow hover:scale-105 transition-transform">
+        <p>"COAR me abrió las puertas al mundo. Aprendí más de lo que imaginaba y conocí a personas increíbles."</p>
+        <span class="text-sm text-gray-500">— Valeria, COAR Cajamarca</span>
+      </div>
+      <div class="bg-white p-6 rounded shadow hover:scale-105 transition-transform">
+        <p>"Gracias al COAR descubrí mi vocación y desarrollé habilidades que me acompañarán toda la vida."</p>
+        <span class="text-sm text-gray-500">— Diego, COAR Lima</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-postular" class="bg-white text-gray-800 py-20" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10 text-[var(--coar-blue)]">Cómo postular</h2>
+    <ol class="list-decimal max-w-2xl mx-auto space-y-4 text-lg">
+      <li>Estar en el tercio superior de tu colegio.</li>
+      <li>Revisar la convocatoria oficial en <a href="https://www.minedu.gob.pe/coar" class="text-blue-600 underline" target="_blank">minedu.gob.pe/coar</a>.</li>
+      <li>Completar el formulario de postulación y presentar tus documentos.</li>
+      <li>Prepararte para el examen de admisión. ¡Es tu oportunidad!</li>
+    </ol>
+  </section>
+
+  <section id="faq" class="bg-gray-100 py-16" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-8 text-[var(--coar-blue)]">Preguntas frecuentes</h2>
+    <div class="max-w-3xl mx-auto space-y-6">
+      <details class="bg-white p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">¿Es gratuito estudiar en COAR?</summary>
+        <p class="mt-2">
+          Sí, estudiar en un COAR (Colegio de Alto Rendimiento) es completamente gratuito. El Estado peruano cubre todos los costos, incluyendo matrícula, pensión, materiales educativos, alimentación (desayuno, almuerzo y cena) y alojamiento durante los tres años de formación secundaria (de 3.º a 5.º grado). Además, el proceso de admisión también es gratuito, lo que permite que cualquier estudiante de una escuela pública con alto rendimiento académico pueda postular sin ningún costo. Los COAR están diseñados para brindar educación de calidad sin que el factor económico sea una barrera.
+        </p>
+      </details>
+      <details class="bg-white p-4 rounded shadow">
+        <summary class="font-semibold cursor-pointer">¿Dónde están ubicados los COAR?</summary>
+        <p class="mt-2">Hay COAR en cada región del Perú. Puedes postular al más cercano a tu domicilio.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contacto" class="bg-white py-16 text-center">
+    <h2 class="text-3xl font-bold mb-8 text-[var(--coar-blue)]">¿Tienes preguntas? Contáctanos</h2>
+    <form class="max-w-xl mx-auto space-y-4">
+      <input type="text" placeholder="Tu nombre" class="w-full p-3 border border-gray-300 rounded">
+      <input type="email" placeholder="Tu correo" class="w-full p-3 border border-gray-300 rounded">
+      <textarea placeholder="Tu mensaje" class="w-full p-3 border border-gray-300 rounded h-32"></textarea>
+      <button type="submit" class="bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-6 py-3 rounded-full">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <footer class="py-8 bg-black text-center text-sm text-white">
+    Proyecto educativo sin fines de lucro — Inspirando a jóvenes a postular al COAR. <br>
+    <span class="text-gray-400">(2025 - COAR CAJAMARCA - AARÓM CHELZUNO)</span>
+  </footer>
+
+  <div class="marca">Hecho por: Aaróm Chelzuno Bustamante Vargas</div>
+
+  <a href="https://wa.me/51987654321" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    AOS.init();
+    let index = 0;
+    const slides = document.querySelectorAll('.slide');
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 5000);
+  </script>
+</body>
+</html>
